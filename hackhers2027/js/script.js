@@ -1,31 +1,47 @@
-const menuToggle = document.querySelector("#menu-toggle");
-const siteMenu = document.querySelector("#site-menu");
+const menu = document.querySelector("#site-menu-wrap");
+const menuButton = document.querySelector("#menu-button");
 
-function setMenuOpen(isOpen) {
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-  siteMenu.hidden = !isOpen;
-  document.body.classList.toggle("menu-open", isOpen);
+function closeMenu() {
+  menu.classList.remove("is-open");
+  menuButton.setAttribute("aria-expanded", "false");
 }
 
-menuToggle.addEventListener("click", () => {
-  setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+menuButton.addEventListener("click", () => {
+  const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+  menu.classList.toggle("is-open", !isOpen);
+  menuButton.setAttribute("aria-expanded", String(!isOpen));
 });
 
-siteMenu.addEventListener("click", (event) => {
-  if (event.target.closest("a")) {
-    setMenuOpen(false);
-  }
+menu.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", closeMenu);
 });
 
 document.addEventListener("click", (event) => {
-  if (!event.target.closest(".menu-wrap") && menuToggle.getAttribute("aria-expanded") === "true") {
-    setMenuOpen(false);
+  if (!menu.contains(event.target)) {
+    closeMenu();
   }
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
-    setMenuOpen(false);
-    menuToggle.focus();
+  if (event.key === "Escape") {
+    closeMenu();
+    menuButton.focus();
   }
+});
+
+document.querySelectorAll(".faq .question").forEach((question) => {
+  question.addEventListener("click", () => {
+    const item = question.closest("li");
+    const shouldOpen = !item.classList.contains("active");
+
+    document.querySelectorAll(".faq li").forEach((faqItem) => {
+      faqItem.classList.remove("active");
+      faqItem.querySelector(".question").setAttribute("aria-expanded", "false");
+    });
+
+    if (shouldOpen) {
+      item.classList.add("active");
+      question.setAttribute("aria-expanded", "true");
+    }
+  });
 });

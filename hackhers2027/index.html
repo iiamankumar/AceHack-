@@ -1,132 +1,133 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101416">
-    <meta name="description" content="AceHack 6.0: 36 hours to step beyond the ordinary. March 26-27, 2027.">
-    <title>AceHack 6.0 | Beyond the Streets</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f102f">
+    <meta name="description" content="AceHack 6.0 — Beyond the Streets. March 26-27, 2027.">
+    <title>AceHack 6.0</title>
     <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
+        integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sen:wght@400;700;800&family=Schoolbell&display=swap" rel="stylesheet">
     <script src="js/script.js" defer></script>
+    <script src="js/trail.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <a class="brand" href="#home" aria-label="AceHack 6.0 home">
-            <span class="brand-mark" aria-hidden="true">AH</span>
-            <span class="brand-name">ACEHACK <span>6.0</span></span>
-        </a>
-
-        <div class="menu-wrap">
-            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
-                <span>Menu</span>
-                <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
-            </button>
-            <nav class="menu-panel" id="site-menu" aria-label="Main menu" hidden>
-                <a href="#home">Home <span>01</span></a>
-                <a href="#faqs">FAQs <span>02</span></a>
-                <a href="#contact">Contact <span>03</span></a>
-            </nav>
-        </div>
-    </header>
+<div id="page-bg">
+    <div class="dropdown" id="site-menu-wrap">
+        <button class="dropbtn" id="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <nav class="dropdown-content" id="site-menu" aria-label="Main menu">
+            <a href="#title">Home</a>
+            <a href="#faq">FAQs</a>
+            <a href="#footer">Contact</a>
+        </nav>
+    </div>
 
     <main>
-        <section class="hero" id="home" aria-labelledby="hero-title">
-            <div class="hero-noise" aria-hidden="true"></div>
-            <div class="hero-copy">
-                <p class="eyebrow"><span class="status-dot"></span> Rajasthan's biggest student-run hackathon</p>
-                <h1 id="hero-title">ACE<br><span class="hero-title-bottom">HACK <em>6.0</em></span></h1>
-                <p class="hero-theme-label">PRESENTS</p>
-                <p class="hero-theme">BEYOND<br>THE STREETS<span class="theme-period">.</span></p>
-                <div class="hero-meta">
-                    <p><span class="meta-label">WHEN</span>26-27 March 2027</p>
-                    <p><span class="meta-label">THE EXPERIENCE</span>36 hours. One big idea.</p>
-                </div>
-                <button class="register-button" type="button" disabled>
-                    Registration Opening Soon <span aria-hidden="true">↗</span>
-                </button>
-            </div>
-            <div class="hero-art" aria-hidden="true">
-                <span class="orbit orbit-one"></span>
-                <span class="orbit orbit-two"></span>
-                <span class="sun-disc"></span>
-                <div class="cityscape">
-                    <span></span><span></span><span></span><span></span><span></span>
-                    <span></span><span></span><span></span><span></span><span></span>
-                    <span></span><span></span>
-                </div>
-                <span class="hero-coordinate">26° 55' N&nbsp; / &nbsp;75° 47' E</span>
-            </div>
-            <a class="scroll-cue" href="#about"><span></span>SCROLL TO EXPLORE</a>
-            <span class="hero-index" aria-hidden="true">001 / 003</span>
-        </section>
-
-        <section class="about section-pad" id="about" aria-labelledby="about-title">
-            <div class="section-kicker"><span>01</span> THE NEXT EVOLUTION</div>
-            <div class="about-layout">
-                <div class="about-heading">
-                    <h2 id="about-title">Built to go<br><em>beyond.</em></h2>
-                    <p class="about-stamp">JAIPUR, INDIA<br>26—27 MAR 2027</p>
-                </div>
-                <div class="about-copy">
-                    <p class="about-lead">AceHack 6.0 is the next evolution of Rajasthan's biggest student-run hackathon — a 36-hour experience bringing together innovators, developers, and creators from across the country to push boundaries and build something extraordinary.</p>
-                    <p>Building on the success of AceHack 5.0, an official MLH Member Event, this edition takes the experience further with bigger ambitions, fresh challenges, and a bold new vision.</p>
-                    <p>Inspired by the spirit of GTA, <strong>BEYOND THE STREETS</strong> is more than just a theme — it's about exploring new horizons, challenging limits, and turning bold ideas into reality.</p>
-                    <p>Get ready for 36 hours of innovation, challenges, collaboration, and an experience like no other.</p>
-                    <p class="about-manifesto">STEP BEYOND THE ORDINARY.<br>OWN THE STREETS.<br>SHAPE THE FUTURE.</p>
-                </div>
-            </div>
-            <div class="hours-banner" aria-label="36 hours of building">
-                <span>36</span><span>HOURS</span><span>TO BUILD WHAT'S NEXT</span>
-            </div>
-        </section>
-
-        <section class="faqs section-pad" id="faqs" aria-labelledby="faqs-title">
-            <div class="section-kicker"><span>02</span> GOOD TO KNOW</div>
-            <div class="faq-layout">
-                <div class="faq-intro">
-                    <h2 id="faqs-title">A few<br><em>questions?</em></h2>
-                    <p>More event details will be shared as we get closer. Keep an eye out.</p>
-                </div>
-                <div class="faq-list">
-                    <details>
-                        <summary><span>01</span> What is AceHack 6.0?<b aria-hidden="true">+</b></summary>
-                        <p>A 36-hour student-run hackathon bringing together innovators, developers, and creators from across the country to build something extraordinary.</p>
-                    </details>
-                    <details>
-                        <summary><span>02</span> When is the event?<b aria-hidden="true">+</b></summary>
-                        <p>AceHack 6.0 takes place on 26-27 March 2027.</p>
-                    </details>
-                    <details>
-                        <summary><span>03</span> What does “Beyond the Streets” mean?<b aria-hidden="true">+</b></summary>
-                        <p>It's this edition's theme: explore new horizons, challenge limits, and turn bold ideas into reality.</p>
-                    </details>
-                    <details>
-                        <summary><span>04</span> How can I register?<b aria-hidden="true">+</b></summary>
-                        <p>Registration is opening soon. Check back here for updates.</p>
-                    </details>
-                    <details>
-                        <summary><span>05</span> Who can participate?<b aria-hidden="true">+</b></summary>
-                        <p>Eligibility and participation details will be announced when registration opens.</p>
-                    </details>
+        <section class="section" id="title">
+            <div class="title-content">
+                <div id="title-image-spacer"></div>
+                <h1 id="title-name">AceHack 6.0</h1>
+                <h2 id="title-subname">BEYOND THE STREETS</h2>
+                <button id="title-register" class="btn" type="button" disabled>Registration Opening Soon</button>
+                <div id="title-details-wrapper">
+                    <div id="date-group">
+                        <h3 id="title-month">March</h3>
+                        <h3 id="title-date">26-27, 2027</h3>
+                    </div>
+                    <div id="location-group">
+                        <h3 id="title-campus">36 Hours</h3>
+                        <h3 id="title-building">Innovation &amp; Collaboration</h3>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
-            <div class="contact-topline"><span>03 / CONTACT</span><span>THE NEXT CHAPTER STARTS HERE</span></div>
-            <h2 id="contact-title">Got a big idea?<br><em>We want to hear it.</em></h2>
-            <p>Registration details and organizer contact information are coming soon.</p>
-            <a class="contact-link" href="#home">Back to the top <span aria-hidden="true">↑</span></a>
+        <section class="section" id="about">
+            <div id="about-info">
+                <div id="about-details-wrapper">
+                    <div class="paragraph-container">
+                        <h1 class="section-title">About AceHack 6.0</h1>
+                        <p id="paragraph">
+                            <b class="highlight">AceHack 6.0</b> is the next evolution of Rajasthan's biggest student-run hackathon — a 36-hour experience bringing together innovators, developers, and creators from across the country to push boundaries and build something extraordinary.
+                            <br><br>
+                            Building on the success of AceHack 5.0, an official MLH Member Event, this edition takes the experience further with bigger ambitions, fresh challenges, and a bold new vision.
+                            <br><br>
+                            Inspired by the spirit of GTA, <b class="highlight">BEYOND THE STREETS</b> is more than just a theme — it's about exploring new horizons, challenging limits, and turning bold ideas into reality.
+                            <br><br>
+                            Get ready for 36 hours of innovation, challenges, collaboration, and an experience like no other.
+                        </p>
+                    </div>
+                    <div class="right-content">
+                        <h2 id="since-2015">Step Beyond<br>the Ordinary</h2>
+                        <div class="stats-container">
+                            <div class="stats-column">
+                                <h2>36</h2>
+                                <p>Hours</p>
+                            </div>
+                            <div class="stats-column">
+                                <h2>26-27</h2>
+                                <p>March 2027</p>
+                            </div>
+                        </div>
+                        <h2 class="about-manifesto">OWN THE STREETS.<br>SHAPE THE FUTURE.</h2>
+                    </div>
+                </div>
+            </div>
         </section>
+
+        <section class="section" id="faq">
+            <div class="faq-content">
+                <h1 class="faq-title">Frequently Asked Questions</h1>
+                <h4 class="additional-questions">Registration and event details are coming soon.</h4>
+                <div id="all-questions">
+                    <div class="faq-column">
+                        <ul class="faq">
+                            <li>
+                                <button class="question" type="button" aria-expanded="false">What is AceHack 6.0?</button>
+                                <div class="answer">AceHack 6.0 is a 36-hour student-run hackathon bringing together innovators, developers, and creators from across the country to build something extraordinary.</div>
+                            </li>
+                            <li>
+                                <button class="question" type="button" aria-expanded="false">When is the event?</button>
+                                <div class="answer">AceHack 6.0 takes place on March 26-27, 2027.</div>
+                            </li>
+                            <li>
+                                <button class="question" type="button" aria-expanded="false">What is this year's theme?</button>
+                                <div class="answer">Beyond the Streets is about exploring new horizons, challenging limits, and turning bold ideas into reality.</div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="faq-column">
+                        <ul class="faq">
+                            <li>
+                                <button class="question" type="button" aria-expanded="false">How do I register?</button>
+                                <div class="answer">Registration is opening soon. Check back for updates.</div>
+                            </li>
+                            <li>
+                                <button class="question" type="button" aria-expanded="false">Who can participate?</button>
+                                <div class="answer">Eligibility and participation details will be shared when registration opens.</div>
+                            </li>
+                            <li>
+                                <button class="question" type="button" aria-expanded="false">Where can I find event updates?</button>
+                                <div class="answer">More information will be shared here as the event approaches.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="footer">
+            <div class="contact-info">
+                <h3>Contact</h3>
+                <p>AceHack 6.0</p>
+                <p>Contact details coming soon.</p>
+            </div>
+        </footer>
     </main>
-
-    <footer class="site-footer">
-        <a class="brand footer-brand" href="#home" aria-label="AceHack 6.0 home">
-            <span class="brand-mark" aria-hidden="true">AH</span>
-            <span class="brand-name">ACEHACK <span>6.0</span></span>
-        </a>
-        <p>STEP BEYOND THE ORDINARY. OWN THE STREETS. SHAPE THE FUTURE.</p>
-        <span>26-27 MARCH 2027</span>
-    </footer>
+</div>
 </body>
 </html>
